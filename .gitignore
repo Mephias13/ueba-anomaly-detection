@@ -1,0 +1,18 @@
+# Raw telemetry never leaves the machine: the daily rhythm of its owner is recoverable
+# from it. See README, privacy section.
+data/
+
+# Generated artefacts, except the report shipped as the testing result
+reports/*.jsonl
+reports/*.png
+reports/*.html
+!reports/report.html
+
+collector.log
+collector.err
+collector.pid
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

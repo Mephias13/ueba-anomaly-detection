@@ -1,0 +1,8 @@
+psutil>=7.0
+numpy>=2.0
+torch>=2.0
+pandas>=2.0
+matplotlib>=3.8
+streamlit>=1.40
+altair>=5.0
+pytest>=8.0
